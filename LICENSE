@@ -1,0 +1,101 @@
+Lyra Software License Agreement
+
+Copyright (c) 2026 Team EVA. All rights reserved.
+
+This Software License Agreement ("Agreement") governs your access to and use
+of Lyra and its associated files ("Software"). By downloading, installing,
+copying, or using the Software, you agree to be bound by this Agreement. If
+you do not agree, do not download, install, or use the Software.
+
+1. Definitions
+"Software" means the Lyra executable(s), plugin modules (including `.lyrc`
+packages and manifests), user interface, visual assets, icons, logos,
+updates, and any accompanying documentation made available by Team EVA.
+
+2. Grant of License (Personal, Non-Commercial Use Only)
+Subject to your compliance with this Agreement, Team EVA grants you a
+limited, revocable, non-exclusive, non-transferable, royalty-free license
+to download, install, and use unmodified copies of the Software solely for
+your own personal, non-commercial use.
+
+3. Restrictions
+Except where expressly permitted in writing by Team EVA, you may NOT:
+  (a) sell, resell, rent, lease, sublicense, monetize, bundle, or use the
+      Software for any commercial purpose or to provide a hosted service
+      (SaaS) or commercial service to third parties;
+  (b) redistribute, mirror, publish, share, or upload original or modified
+      copies of the Software or its plugin packages;
+  (c) modify, adapt, translate, alter, or create derivative works of the
+      Software, or distribute altered, patched, or malicious `.lyrc` files;
+  (d) remove, obscure, or alter any copyright, attribution, or license
+      notices, misrepresent the Software as your own work, or use the
+      names, logos, or branding of Lyra or Team EVA without prior written
+      permission;
+  (e) bypass or circumvent integrity checks, packaging protections, or
+      update mechanisms of the Software;
+  (f) reverse engineer, decompile, disassemble, or attempt to derive the
+      source code or internal structure of the Software, EXCEPT to the
+      extent that such activity is expressly permitted by applicable
+      mandatory law despite this limitation.
+
+4. Ownership
+The Software is licensed, not sold. Team EVA retains all right, title, and
+interest in and to the Software, including all copyrights and intellectual
+property rights, as well as the names, logos, and branding of Lyra and
+Team EVA. All rights not expressly granted under this Agreement are reserved
+by Team EVA.
+
+5. AI Features, System Tools, and User Responsibility
+The Software may generate AI outputs, interact with web pages, execute
+terminal commands, and read or modify local files based on your inputs and
+approvals. You are solely responsible for:
+  (a) reviewing and approving any commands, code changes, or file edits
+      before execution;
+  (b) the accuracy, legality, and consequences of your prompts, configurations,
+      and any content or actions generated through the Software;
+  (c) safeguarding your API keys, credentials, backups, and local data.
+
+6. Third-Party Models, Services, and Components
+The Software may interoperate with third-party AI models (e.g. GGUF weights
+from Hugging Face or local runtimes), cloud API providers, search services,
+and system components such as Microsoft Edge WebView2. Those third-party
+models, services, and components are governed exclusively by their own
+licenses, terms of service, and privacy policies. Team EVA is not
+responsible for their availability, behavior, content, or any fees or API
+usage charges you incur.
+
+7. Updates and Support
+Team EVA may release optional updates, changes, or plugin revisions at its
+sole discretion, but has no obligation to maintain, support, patch, or
+continue providing the Software or any online service/repository hosting it.
+
+8. Disclaimer of Warranty ("AS IS")
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND
+WITHOUT WARRANTY OF ANY KIND, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING
+BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY, SECURITY, OR RELIABILITY. TEAM
+EVA DOES NOT WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE, UNINTERRUPTED,
+OR FREE FROM DEFECTS OR DATA LOSS.
+
+9. Limitation of Liability
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL TEAM
+EVA BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY,
+PUNITIVE, OR CONSEQUENTIAL DAMAGES (INCLUDING LOSS OF DATA, LOSS OF PROFITS,
+BUSINESS INTERRUPTION, SYSTEM DAMAGE, OR THIRD-PARTY API CHARGES) ARISING
+OUT OF OR RELATED TO YOUR USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF
+ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+10. Termination
+This Agreement terminates automatically and immediately without notice if
+you breach any of its terms. Upon termination, you must immediately stop
+using the Software and permanently delete all copies in your possession.
+Sections 4, 5, 6, 8, 9, and 11 survive termination.
+
+11. Governing Law and Severability
+This Agreement is governed by the laws of Italy and applicable European
+Union law, without regard to conflict-of-law principles. Nothing in this
+Agreement limits any non-waivable statutory rights granted by mandatory
+applicable law. If any provision of this Agreement is held invalid or
+unenforceable, that provision shall be enforced to the maximum extent
+permissible and all remaining provisions shall remain in full force and
+effect.

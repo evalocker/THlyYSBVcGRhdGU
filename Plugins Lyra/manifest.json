@@ -1,0 +1,44 @@
+{
+    "plugins": [
+        {
+            "id": "lyra_core",
+            "name": "Lyra Core",
+            "version": "0.0.1",
+            "file": "lyra_core.lyrc",
+            "size": 429637,
+            "sha256": "adcd2f47206dd7807bee021e96b3cd0d709a470545cdebf230f801f48b7ca6fb"
+        },
+        {
+            "id": "lyra_search",
+            "name": "Search Plus",
+            "version": "0.0.1",
+            "file": "lyra_search.lyrc",
+            "size": 96157,
+            "sha256": "9c6ee84d1be775ccd0a9b0068030a7f5f8cf3fa0befb471a44cad2875ba9ef2a"
+        },
+        {
+            "id": "lyra_programming",
+            "name": "Lyra Programming",
+            "version": "0.0.1",
+            "file": "lyra_programming.lyrc",
+            "size": 120509,
+            "sha256": "a5605ce375e553fe365edfaa59692144350510ba5573e9314f4e0414c42b5860"
+        },
+        {
+            "id": "lyra_cloud_tool",
+            "name": "Cloud & Tool",
+            "version": "0.0.1-beta",
+            "file": "lyra_cloud_tool.lyrc",
+            "size": 1255037,
+            "sha256": "d0b54fb8324d6a28b62850431dfa2f57f6813c4021b1bf6013223b84c444a654"
+        },
+        {
+            "id": "lyra_local_server",
+            "name": "MCP & Local Server",
+            "version": "0.0.1",
+            "file": "lyra_local_server.lyrc",
+            "size": 72411,
+            "sha256": "56012361545f32004a145949115a421a4c450cc1ddeb72a760920d8b9e952061"
+        }
+    ]
+}
